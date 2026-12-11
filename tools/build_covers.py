@@ -369,6 +369,7 @@ JOBS_BUDDHIST = [
     ("chudo", "中道", "仏教語"),
     ("jofukyo", "常不軽", "仏教語"),
     ("sokushin", "即身成仏", "仏教語"),
+    ("indaramo", "因陀羅網", "仏教語"),
 ]
 
 if __name__ == "__main__":
