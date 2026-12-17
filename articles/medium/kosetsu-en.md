@@ -71,7 +71,7 @@ A child at the window shouts that it's snowing. A parent, still holding a phone,
 
 ## At the gate
 
-Pang pointed at the snow and said each flake fell where it fell. Quan asked where that was. Xuedou would have thrown a snowball, and Qing thought even that would have come too late. Meanwhile the snow kept coming down. By the time anyone asked where it was falling, it had already landed on all eleven of them.
+Pang pointed at the snow and said each flake fell where it fell. Quan asked where that was. Xuedou would have thrown a snowball, and Qing thought even that would have come too late. Meanwhile the snow kept coming down. By the time Quan asked where it was falling, it had already landed on Pang and all ten of his escorts.
 
 ---
 ¹ Layman Pang (龐蘊, Pang Yun): a lay student of Shitou and Mazu in the late eighth century who never became a monk. His dates are not firmly known. He appears earlier in this series ("Unsui Hansai" and "Seikousui").
