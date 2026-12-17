@@ -8,7 +8,7 @@ tags: ["Overthinking", "Self Improvement", "Mindfulness", "Psychology", "Zen"]
 created: 2026-12-17
 published_url: ""
 cover: "../covers/kosetsu.png"
-source: "新規執筆（禅語シリーズ・場面描写型タイトル第2クール21本目）。龐居士の平手打ち・雪竇の雪玉の案をタイトルに明かさない。CBETA XML原文(raw.githubusercontent.com/cbeta-org/xml-p5)を執筆者が照合(龐蘊の章を祖堂集B25n0144・景徳伝灯録T51n2076・天聖広灯録X78n1553で、龐居士語録X69n1336、雪竇の語録T47n1996、古尊宿語録X68n1315、建中靖国続灯録X78n1556、聯燈会要X79n1557、五灯会元X80n1565、禅宗頌古聯珠通集X65n1295、碧巌録T48n2003を『好雪』『不落別處』『辭藥山』『十禪客』『全禪』『雪團』『龐』で検索): 碧巌録第42則『龐居士辭藥山。山命十人禪客。相送至門首。居士指空中雪云。好雪片片不落別處。時有全禪客云。落在什麼處。士打一掌。全云。居士也不得草草。士云。汝恁麼稱禪客。閻老子未放汝在。全云。居士作麼生。士又打一掌云。眼見如盲。口說如啞。雪竇別云。初問處但握雪團便打』。圜悟評唱『全禪客…也不是他不知落處。各有機鋒。卷舒不同。然有不到居士處。所以落他架下。難出他彀中』『雪竇恁麼。要不辜他問端。只是機遲。慶藏主道。居士機如掣電。等爾握雪團。到幾時。和聲便應和聲打。方始勦絕』『古人以雪明一色邊事』、雪竇の頌『雪團打雪團打龐老機關沒可把…』。祖堂集(952)の龐居士章(偈と臨終)、景徳伝灯録(1004)巻8の龐蘊章、天聖広灯録(1036)にはこの話が無い。古尊宿語録巻34『佛眼禪師語錄』(佛眼清遠1067-1120)に『因雪上堂，舉龐居士辭藥山因緣，師云：全禪客當斷不斷，返遭其亂』と雪朝の上堂の頌。龐居士語録(X69n1336)は『節度使于頔編集／優婆塞世燈重梓』で後世の刊本(刊年は本文で書かない)。聯燈会要(1183)・五灯会元(1252)にも。建中靖国続灯録には無い。文化的具体物はウィルソン・ベントレー(1885年1月15日、バーモント州ジェリコで単一の雪の結晶を初めて撮影(ギネス)／顕微鏡に蛇腹カメラ／溶ける前に寒い中で手早く／生涯で5,000超の結晶／1931年W・J・ハンフリーズとの共著『Snow Crystals』に2,000超(スミソニアン:2,400超)の画像／1931年12月23日、吹雪の中に出たあと肺炎で死去)。primary Overthinking はシリーズ初出。近接: unsuihansai・seikousui(同じ龐蘊、別の出来事)、utekisei(音とラベル、知覚)とは角度が別(本記事は、指さされたものにすぐ問いで返す癖)。yuzan(行き先を言わない報告)とも別。"
+source: "新規執筆（禅語シリーズ・場面描写型タイトル第2クール21本目）。龐居士の平手打ち・雪竇の雪玉の案をタイトルに明かさない。CBETA XML原文(raw.githubusercontent.com/cbeta-org/xml-p5)を執筆者が照合(龐蘊の章を祖堂集B25n0144・景徳伝灯録T51n2076・天聖広灯録X78n1553で、龐居士語録X69n1336、雪竇の語録T47n1996、古尊宿語録X68n1315、建中靖国続灯録X78n1556、聯燈会要X79n1557、五灯会元X80n1565、禅宗頌古聯珠通集X65n1295、碧巌録T48n2003を『好雪』『不落別處』『辭藥山』『十禪客』『全禪』『雪團』『龐』で検索): 碧巌録第42則『龐居士辭藥山。山命十人禪客。相送至門首。居士指空中雪云。好雪片片不落別處。時有全禪客云。落在什麼處。士打一掌。全云。居士也不得草草。士云。汝恁麼稱禪客。閻老子未放汝在。全云。居士作麼生。士又打一掌云。眼見如盲。口說如啞。雪竇別云。初問處但握雪團便打』。圜悟評唱『全禪客…也不是他不知落處。各有機鋒。卷舒不同。然有不到居士處。所以落他架下。難出他彀中』『雪竇恁麼。要不辜他問端。只是機遲。慶藏主道。居士機如掣電。等爾握雪團。到幾時。和聲便應和聲打。方始勦絕』『古人以雪明一色邊事』、雪竇の頌『雪團打雪團打龐老機關沒可把…』。祖堂集(952)の龐居士章(偈と臨終)、景徳伝灯録(1004)巻8の龐蘊章、天聖広灯録(1036)にはこの話が無い。古尊宿語録巻44『寶峰雲庵真淨禪師住金陵報寧語錄三』(真淨克文1025-1102)に『因雪上堂，舉龐居士辭藥山因緣，師云：全禪客當斷不斷，返遭其亂』(執筆者は見出しを読み違えて佛眼としていた。fact-checkerが訂正)。佛眼清遠は巻30偈頌で『何必區區握雪團』と雪竇の雪玉に言及するのみ。龐居士語録(X69n1336)は『節度使于頔編集／優婆塞世燈重梓』で後世の刊本(刊年は本文で書かない)。聯燈会要(1183)・五灯会元(1252)にも。建中靖国続灯録には無い。fact-checker(Opus)の指摘を反映(2026-12-17): 真淨への訂正・『雪の朝』→雪の日、雪竇の別語は結末ではなく最初の問いへの別の一手、圜悟は慶藏主を引いて雪竇を『遅い』と評す(穏やかではない)、案件を選んだのは雪竇、『碧巌録で初めて全文』と読める書き方の修正、『各有機鋒』は二人、『一色邊事』は圜悟が越えるべき段階として扱うため削除、結びのrenge同型文の解消、祖堂集の脚注、聯燈會要の英訳統一。文化的具体物はウィルソン・ベントレー(1885年1月15日、バーモント州ジェリコで単一の雪の結晶を初めて撮影(ギネス)／顕微鏡に蛇腹カメラ／溶ける前に寒い中で手早く／生涯で5,000超の結晶／1931年W・J・ハンフリーズとの共著『Snow Crystals』に2,000超(スミソニアン:2,400超)の画像／1931年12月23日、吹雪の中に出たあと肺炎で死去)。primary Overthinking はシリーズ初出。近接: unsuihansai・seikousui(同じ龐蘊、別の出来事)、utekisei(音とラベル、知覚)とは角度が別(本記事は、指さされたものにすぐ問いで返す癖)。yuzan(行き先を言わない報告)とも別。"
 ---
 
 <!--
@@ -37,21 +37,21 @@ Pang slapped him.
 
 Pang slapped him again. "Eyes open, and you see like a blind man. Mouth open, and you talk like a mute."
 
-## A sentence that was already complete
+## Good snow, and a riddle
 
 Pang's remark needed nothing added. Good snow, each flake landing exactly where it lands. Quan heard a riddle and asked for the answer, while the snow went on falling.
 
-Yuanwu³, the commentator who later made this case part of the Blue Cliff Record, is fairer to Quan than the slaps suggest. It isn't that Quan didn't know where the snow was falling, he writes; every monk has his own edge, and they use it differently. But the question left Quan a step behind Pang, and once there, he couldn't get out from under him. Yuanwu adds that the old teachers used snow to point at the side of things where everything is a single color.
+Yuanwu³, whose commentary on this case became part of the Blue Cliff Record, doesn't write Quan off. It isn't that Quan didn't know where it lands, he says; each of the two had his own edge and used it his own way. But the question left Quan a step behind Pang, and once there, he couldn't get out from under him.
 
 ## A snowball, and whether it would have been fast enough
 
-Xuedou⁴, whose verses Yuanwu was commenting on, proposed a different ending. At Quan's first question, he said, Pang should simply have packed a snowball and thrown it. His verse on the case opens by calling for the snowball twice over.
+Xuedou⁴, who chose the case and wrote the verse Yuanwu was commenting on, suggested a different first move. At Quan's first question, he said, Pang should simply have packed a snowball and thrown it. His verse on the case opens by calling for the snowball twice over.
 
-Yuanwu passes on the view of a monk named Qing, who kept the sutra library, and who wasn't impressed. Pang moved like lightning, Qing said. How long would you be standing there packing snow? The reply has to come with the sound of the question, not after it. Yuanwu's own verdict is gentler: Xuedou wanted to do justice to the question, and was simply a little slow.
+Yuanwu wasn't impressed. Xuedou meant to do the question justice, he writes, but he was slow. To back this up he quotes a monk named Qing, who kept the sutra library: Pang moved like lightning, and how long would you be standing there packing snow? The reply has to come with the sound of the question, not after it.
 
-## Not in Pang's early chapters
+## Pang's early chapters, without the snow
 
-The Zutangji⁵ of 952 gives Pang a chapter full of his verses and the story of his death, and there's no snow in it. The Jingde record of 1004 and the lamp record of 1036 don't have the episode either. Xuedou, in the early eleventh century, knew it well enough to rewrite the ending, and Foyan⁶, who died in 1120, raised it on a snowy morning: Quan failed to cut when it was time to cut, he said, and got the trouble back. A collection of Pang's sayings, traditionally credited to the provincial governor Yu Di, tells it too, but that collection survives only in a much later printing. The full exchange is written out in the Blue Cliff Record, around 1125, and in collections after it.
+The Zutangji⁵ of 952 gives Pang a chapter full of his verses and the story of his death, and there's no snow in it. The Jingde record of 1004 and the lamp record of 1036 don't have the episode either. Xuedou, in the eleventh century, knew it well enough to offer his own move, and Zhenjing⁶, who died in 1102, raised it in a sermon on a snowy day: Quan failed to cut when it was time to cut, he said, and brought the trouble on himself. A collection of Pang's sayings, traditionally credited to the provincial governor Yu Di, tells it too, but that collection survives only in a much later printing. The case as it's read today, with Xuedou's alternative and his verse, comes down to us in the Blue Cliff Record of around 1125.
 
 ## Snowflake Bentley
 
@@ -71,14 +71,14 @@ A child at the window shouts that it's snowing. A parent, still holding a phone,
 
 ## At the gate
 
-Pang pointed at the snow and said each flake fell where it fell. Quan asked where that was. Xuedou would have thrown a snowball, and Qing thought even that would have come too late. One plain way to read it, at least, is this: by the time anyone asked where the snow was falling, it had already landed on all eleven of them.
+Pang pointed at the snow and said each flake fell where it fell. Quan asked where that was. Xuedou would have thrown a snowball, and Qing thought even that would have come too late. Meanwhile the snow kept coming down. By the time anyone asked where it was falling, it had already landed on all eleven of them.
 
 ---
 ¹ Layman Pang (龐蘊, Pang Yun): a lay student of Shitou and Mazu in the late eighth century who never became a monk. His dates are not firmly known. He appears earlier in this series ("Unsui Hansai" and "Seikousui").
 ² Yaoshan Weiyan (藥山惟儼): a student of Shitou, usually dated 745–828.
 ³ Yuanwu Keqin (圜悟克勤): 1063–1135; his commentary on Xuedou's verses became the Blue Cliff Record (碧巖錄, c. 1125).
 ⁴ Xuedou Chongxian (雪竇重顯): 980–1052; his verses on old cases became the basis of the Blue Cliff Record, where this is case 42.
-⁵ Zutangji (祖堂集): the oldest surviving collection of Chan biographies, compiled in 952.
-⁶ Foyan Qingyuan (佛眼清遠): 1067–1120; his recorded sayings are in the Recorded Sayings of the Ancient Worthies (古尊宿語錄).
+⁵ Zutangji (祖堂集): traditionally dated to 952; the only complete surviving text is a 1245 Korean woodblock edition.
+⁶ Zhenjing Kewen (真淨克文): 1025–1102, a student of Huanglong Huinan; his recorded sayings are in the Recorded Sayings of the Ancient Worthies (古尊宿語錄).
 
-*Sources: Case 42 of the Blue Cliff Record (碧巖錄, c. 1125), with Xuedou's alternative ending and verse and Yuanwu's commentary; Pang's chapters in the Zutangji (祖堂集, 952) and the Jingde Chuandenglu (景德傳燈錄, 1004); the Tiansheng Guangdenglu (天聖廣燈錄, 1036); Foyan's recorded sayings in the Recorded Sayings of the Ancient Worthies (古尊宿語錄); the Recorded Sayings of Layman Pang (龐居士語錄); the Essentials of the United Lamps (聯燈會要, 1183); Wilson A. Bentley and W. J. Humphreys, Snow Crystals (1931).*
+*Sources: Case 42 of the Blue Cliff Record (碧巖錄, c. 1125), with Xuedou's alternative and verse and Yuanwu's commentary; Pang's chapters in the Zutangji (祖堂集, 952) and the Jingde Chuandenglu (景德傳燈錄, 1004); the Tiansheng Guangdenglu (天聖廣燈錄, 1036); Zhenjing's recorded sayings in the Recorded Sayings of the Ancient Worthies (古尊宿語錄); the Recorded Sayings of Layman Pang (龐居士語錄); the Essentials of the Collected Lamp (聯燈會要, 1183); Wilson A. Bentley and W. J. Humphreys, Snow Crystals (1931).*
