@@ -163,6 +163,11 @@
 - 見出し `"## The version ..."` 型（"The version you're still holding at arm's length" /
   "The version with nothing to show for it" / "The version with no one else in the room" の3本、
   aisatsu の4本目衝突で検知・回避=2026-09-05）。
+- **結びのビートで登場人物の言動を過去形で順に並べ直し(「A は…、B は…、C は…」)、最後に控えめな解釈の一文で締める型**
+  （renge「One plain way to take it, at least, is this:」/ kosetsu / gyuka「Whatever else the case means, it points at…」/
+  kanba「The case leaves its puzzle where Xuanjue found it:」/ shimon の5本。JA も「素直な読み方の一つとして、少なくともこう言えるでしょう」
+  が renge・kosetsu で完全一致）。2026-12-18 fact-checker(Opus)が kanba・gyuka の精査で検知。新規記事では人物を並べ直さず、
+  **一つの具体的な場面・像で終える**（例: kanba「趙州が訪ねた翌朝の道」、gyuka「このたとえ話を最初に聞いたのは、あと少しのところまで来ていた人」）。
 - 文頭 `"Most people ..."`（anjin / joju ×2 / kasui ×2 / kissako / kohin / senpatsu の8本、
   aisatsu で検知・回避=2026-09-05）。ビート冒頭でこの構文を多用しないこと。
 
