@@ -168,6 +168,11 @@
   kanba「The case leaves its puzzle where Xuanjue found it:」/ shimon の5本。JA も「素直な読み方の一つとして、少なくともこう言えるでしょう」
   が renge・kosetsu で完全一致）。2026-12-18 fact-checker(Opus)が kanba・gyuka の精査で検知。新規記事では人物を並べ直さず、
   **一つの具体的な場面・像で終える**（例: kanba「趙州が訪ねた翌朝の道」、gyuka「このたとえ話を最初に聞いたのは、あと少しのところまで来ていた人」）。
+- **結びを `"Picture the …"` / 「〜を思い浮かべてみてください」で始める型**（kanba / saigyu / hanzu で3本連続。2026-12-22
+  fact-checker(Opus)が hanzu で検知・回避し「Noon at the hall.」「昼どきの僧堂。」と場面から直接書き出す形に変更）。
+  一つの場面で終える場合も、命令文で始めず場面そのものから書き出す。
+- 由来ビートの骨組み `"The Zutangji of 952 [動詞]… The Jingde record of 1004 has…"`（saigyu / kosetsu / hanzu、kanba・toshu も近い）。
+  書名と年を主語に並べる構文を続けない（hanzu で「いちばん古い章に、もう出てきます」型に変更）。
 - 文頭 `"Most people ..."`（anjin / joju ×2 / kasui ×2 / kissako / kohin / senpatsu の8本、
   aisatsu で検知・回避=2026-09-05）。ビート冒頭でこの構文を多用しないこと。
 
