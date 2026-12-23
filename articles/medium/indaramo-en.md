@@ -1,5 +1,5 @@
 ---
-title: "A Giant Buddha's Pedestal Hides Twenty-Eight Tiny Carved Worlds. Buddhist Monks Pictured Jewels Mirroring Each Other Forever. The Buddhist Word \"Indara Mō\" (因陀羅網)."
+title: "A Giant Buddha's Pedestal Is Carved With Tiny Worlds Almost Nobody Sees. Buddhist Monks Pictured Jewels Mirroring Each Other Forever. The Buddhist Word \"Indara Mō\" (因陀羅網)."
 subtitle: "Buddhist Monks Pictured Jewels Mirroring Each Other Forever. The Buddhist Word \"Indara Mō\" (因陀羅網)."
 platform: medium
 lang: en
@@ -9,7 +9,7 @@ created: 2026-12-10
 published_url: ""
 cover: "../covers/indaramo.png"
 series: "仏教語シリーズ（禅語シリーズとは別。華厳宗の教え・東大寺の由来に基づき、禅宗ではないため）"
-source: "新規執筆（仏教語シリーズ）。初稿はWebSearch・外部ネットワークアクセス不可のセッションで執筆。fact-checker（Opus、CBETA原文照合）の精査で複数の事実誤りを修正（2026-12-10）: (1)四法界の体系化者を慧苑としていた誤りを訂正（CBETA原文で確認した限り、四法界の語は澄観の著作にのみ出現し、慧苑の著作には出現しない。体系化者は澄観738-839）、(2)「事事無礙の語が経典原文にあるかで学者の意見が分かれる」という論争を捏造していた誤りを訂正（CBETA原文で華厳経の現存三訳いずれにも「事事無礙」は0件。経典の語ではなく後代の注釈者の術語であることを平叙に）、(3)「無限の鏡像」の詳しい説明は経典自身ではなく智儼(602-668)の注釈（華厳一乗十玄門・因陀羅網境界門）に由来する点を明記、(4)ヴェーダ由来の網はもともと敵を捕らえる武器であり、宝珠が映し合うという像は仏教側の発想である点を明記、(5)蓮弁下部の線刻を「他の世界との境」としていた誤りを訂正（国立歴史民俗博物館の解説に基づき、横線で区切った三界＋百億世界を象徴する七つの須弥山、と訂正）、(6)蓮弁の図像が因陀羅網を直接表現したものという断定を「同じ世界観に立つ」という弱い表現に修正、(7)開眼供養をもって大仏が完成したとする記述を、鍍金はその後も続いたとして訂正、(8)審祥の経歴（新羅で学んだのち大安寺に住した、であり「大安寺で新羅の学問を修めた」ではない）を訂正、(9)「見る人を想定せず刻んだことが教えの要点」という作り手の意図についての断定を削除。ichigu・daichi・suikogyu との角度の違いは執筆前に確認済みだが、fact-checkerの指摘を受け、結びの「石」の比喩をichiguと重複しない形（宝珠の比喩で統一）に修正。小野玄妙の1915年という年は検索要旨1件でのみ確認でき書誌では未確認のため、本文では年を示しつつ断定的な表現は避けた。"
+source: "新規執筆（仏教語シリーズ）。初稿はWebSearch・外部ネットワークアクセス不可のセッションで執筆。fact-checker（Opus、CBETA原文照合）の精査で複数の事実誤りを修正（2026-12-10）: (1)四法界の体系化者を慧苑としていた誤りを訂正（CBETA原文で確認した限り、四法界の語は澄観の著作にのみ出現し、慧苑の著作には出現しない。体系化者は澄観738-839）、(2)「事事無礙の語が経典原文にあるかで学者の意見が分かれる」という論争を捏造していた誤りを訂正（CBETA原文で華厳経の現存三訳いずれにも「事事無礙」は0件。経典の語ではなく後代の注釈者の術語であることを平叙に）、(3)「無限の鏡像」の詳しい説明は経典自身ではなく智儼(602-668)の注釈（華厳一乗十玄門・因陀羅網境界門）に由来する点を明記、(4)ヴェーダ由来の網はもともと敵を捕らえる武器であり、宝珠が映し合うという像は仏教側の発想である点を明記、(5)蓮弁下部の線刻を「他の世界との境」としていた誤りを訂正（国立歴史民俗博物館の解説に基づき、横線で区切った三界＋百億世界を象徴する七つの須弥山、と訂正）、(6)蓮弁の図像が因陀羅網を直接表現したものという断定を「同じ世界観に立つ」という弱い表現に修正、(7)開眼供養をもって大仏が完成したとする記述を、鍍金はその後も続いたとして訂正、(8)審祥の経歴（新羅で学んだのち大安寺に住した、であり「大安寺で新羅の学問を修めた」ではない）を訂正、(9)「見る人を想定せず刻んだことが教えの要点」という作り手の意図についての断定を削除。ichigu・daichi・suikogyu との角度の違いは執筆前に確認済みだが、fact-checkerの指摘を受け、結びの「石」の比喩をichiguと重複しない形（宝珠の比喩で統一）に修正。小野玄妙の1915年という年は検索要旨1件でのみ確認でき書誌では未確認のため、本文では年を示しつつ断定的な表現は避けた。自己点検とfact-checkerの指摘で訂正(2026-12-23): 二十八枚すべてに世界が刻まれているというタイトルの断定、宮廷がすでにこの教えを受け入れていたという断定を削除。"
 ---
 
 <!--
@@ -18,11 +18,11 @@ Medium投稿手順:
 2. Medium の Subtitle 欄には、下の [MEDIUM SUBTITLE] の一行をそのまま貼る(140字制限に収まる長さで作成済み)
 3. front matter の title/subtitle フィールドは記事管理・検索用のフル文字列で、Mediumにそのまま貼るものではない
 
-[MEDIUM TITLE] A Giant Buddha's Pedestal Hides Twenty-Eight Tiny Carved Worlds.
+[MEDIUM TITLE] A Giant Buddha's Pedestal Is Carved With Tiny Worlds Almost Nobody Sees.
 [MEDIUM SUBTITLE] Buddhist Monks Pictured Jewels Mirroring Each Other Forever. The Buddhist Word "Indara Mō" (因陀羅網).
 -->
 
-# A Giant Buddha's Pedestal Hides Twenty-Eight Tiny Carved Worlds. Buddhist Monks Pictured Jewels Mirroring Each Other Forever. The Buddhist Word "Indara Mō" (因陀羅網).
+# A Giant Buddha's Pedestal Is Carved With Tiny Worlds Almost Nobody Sees. Buddhist Monks Pictured Jewels Mirroring Each Other Forever. The Buddhist Word "Indara Mō" (因陀羅網).
 
 Stand in front of the Great Buddha at Tōdai-ji in Nara and you're looking at roughly fifteen meters of bronze, cast in the eighth century and repaired more than once since. What almost nobody standing there actually sees is on the pedestal underneath it: twenty-eight bronze lotus petals, most of them damaged or recast since the original casting. On the handful where the engraving still reads clearly, someone cut a tiny, complete world into each one — a seated buddha teaching, flanked by bodhisattvas, with faint lines marking out a universe of its own. The petals sit high enough on the base that nobody on the floor can make any of this out with the naked eye today; a full-scale replica is displayed down at ground level so visitors can actually see the design.
 
@@ -32,7 +32,7 @@ The idea is usually called Indra's net. Indra's¹ palace, the story goes, is hun
 
 ## A Lecture in 740, a Statue by 752
 
-In Japan, the school built on this sutra is Kegon, and its usual starting date is specific. In 740, the monk Rōben⁴ invited Shinjō⁵ — a scholar who had studied in Silla before settling at Daian-ji in Nara — to lecture on the Avatamsaka sutra at Konshu-ji⁶, a temple that would later be reorganized into Tōdai-ji. Within a few years, Emperor Shōmu⁷ vowed to build a colossal statue of Vairocana⁸, the buddha the Avatamsaka sutra treats as the center its whole cosmology turns around — a vow historians also connect to other influences circulating at the imperial court that same period. The statue's eye-opening ceremony was held in 752, though the gilding continued for years afterward; the month after that ceremony, Rōben became Tōdai-ji's first abbot. The lecture came first. The vow and the single largest building project of the century came after it, in a court already primed to take seriously a teaching built on the idea that no part of a whole is complete by itself.
+In Japan, the school built on this sutra is Kegon, and its usual starting date is specific. In 740, the monk Rōben⁴ invited Shinjō⁵ — a scholar who had studied in Silla before settling at Daian-ji in Nara — to lecture on the Avatamsaka sutra at Konshu-ji⁶, a temple that would later be reorganized into Tōdai-ji. Within a few years, Emperor Shōmu⁷ vowed to build a colossal statue of Vairocana⁸, the buddha the Avatamsaka sutra treats as the center its whole cosmology turns around — a vow historians also connect to other influences circulating at the imperial court that same period. The statue's eye-opening ceremony was held in 752, though the gilding continued for years afterward; the month after that ceremony, Rōben became Tōdai-ji's first abbot. The lecture came first. The vow and the single largest building project of the century came after it.
 
 ## Twenty-Eight Petals, Each Carrying Its Own World
 
