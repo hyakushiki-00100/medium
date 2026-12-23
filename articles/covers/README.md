@@ -89,6 +89,7 @@
 | `jofukyo.png` | 1280×720 | 常不軽 / jofukyo（**仏教語シリーズ**。ichigu と同じ生成り色背景・琥珀色アクセント・法輪モチーフ・ラベル「仏教語」） |
 | `sokushin.png` | 1280×720 | 即身成仏 / sokushin（**仏教語シリーズ**。ichigu と同じ生成り色背景・琥珀色アクセント・法輪モチーフ・ラベル「仏教語」） |
 | `indaramo.png` | 1280×720 | 因陀羅網 / indaramo（**仏教語シリーズ**。ichigu と同じ生成り色背景・琥珀色アクセント・法輪モチーフ・ラベル「仏教語」） |
+| `kejo.png` | 1280×720 | 化城 / kejo（**仏教語シリーズ**。ichigu と同じ生成り色背景・琥珀色アクセント・法輪モチーフ・ラベル「仏教語」） |
 
 > カバー仕様（ブランドカラー・構図・フォント）は
 > [`../../docs/article-production-standard.md`](../../docs/article-production-standard.md) を参照。
