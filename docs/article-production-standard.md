@@ -173,6 +173,9 @@
   一つの場面で終える場合も、命令文で始めず場面そのものから書き出す。
 - 由来ビートの骨組み `"The Zutangji of 952 [動詞]… The Jingde record of 1004 has…"`（saigyu / kosetsu / hanzu、kanba・toshu も近い）。
   書名と年を主語に並べる構文を続けない（hanzu で「いちばん古い章に、もう出てきます」型に変更）。
+- 文化的具体物ビートの見出し `"## [人名]'s [名詞]"` 型（Babette's dinner / Andersen's swan / Lincoln's open hours / Pascal's long letter /
+  Thoreau's saunterer / Montaigne's last page / Zhaozhou's bridge / Darwin's golden rule の8本。2026-12-23 fact-checker(Opus)が tenpei で検知・回避し
+  「A habit of writing down the objections」に変更）。内容を表す名詞句にする。
 - 文頭 `"Most people ..."`（anjin / joju ×2 / kasui ×2 / kissako / kohin / senpatsu の8本、
   aisatsu で検知・回避=2026-09-05）。ビート冒頭でこの構文を多用しないこと。
 
