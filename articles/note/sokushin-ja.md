@@ -2,7 +2,7 @@
 title: "空海は十代で、安定した官僚の道を離れました。唐の師はすべての灌頂を授けた後、まもなく世を去ったといいます。仏教語「即身成仏(そくしんじょうぶつ)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [仏教語, エッセイ, 仏教, 即身成仏, 空海, 真言宗, マインドフルネス, 自己実現]
 created: 2026-10-01
 published_url: ""

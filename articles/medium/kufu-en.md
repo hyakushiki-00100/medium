@@ -3,7 +3,7 @@ title: "A Clever Fix and Kung Fu Share the Same Root. The Zen Word \"Kufu\" (工
 subtitle: "The Japanese word for a clever workaround shares a root with kung fu, which never meant a trick. It meant years. The Zen Word \"Kufu\" (工夫)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [Diligence, "Self Improvement", Mindfulness, Productivity, Zen]
 created: 2026-09-05
 published_url: ""

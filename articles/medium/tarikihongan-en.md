@@ -3,7 +3,7 @@ title: "Real Surrender Takes More Courage Than Doing It Alone. The Buddhist Word
 subtitle: "In everyday Japanese it means laziness. The monk who recorded it meant nearly the opposite. The Buddhist Word \"Tariki Hongan\" (他力本願)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [Trust, "Self Improvement", Mindfulness, Delegation, Buddhism]  # tag-strategist 確定済み。1枠目 Trust・4枠目 Delegation はシリーズ初出で primary 重複なし（tag-tracker.md 参照）。5枠目 Buddhism は ichigu と同じ運用
 created: 2026-09-03
 published_url: ""

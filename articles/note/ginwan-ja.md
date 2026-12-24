@@ -2,7 +2,7 @@
 title: "ある僧が「提婆宗とは何か」と尋ねると、師はただ「銀の椀に雪を盛る」とだけ答えました。禅の公案「銀椀裏盛雪(ぎんわんりにゆきをもる)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 巴陵顥鑑, 雲門文偃, マインドフルネス]
 created: 2026-09-17
 published_url: ""

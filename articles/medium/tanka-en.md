@@ -3,7 +3,7 @@ title: "In Bitter Cold, a Monk Burned the Temple's Wooden Buddha to Keep Warm. W
 subtitle: "When Challenged, He Said He Was After the Relics. The Zen Story \"Tanka Shobutsu\" (丹霞焼仏)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Pragmatism", "Self Improvement", "Mindfulness", "Productivity", "Zen"]
 created: 2026-09-30
 published_url: ""

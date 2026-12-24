@@ -2,7 +2,7 @@
 title: "もっとも過酷な自己否定は、すでに試みられ失敗していた。仏教語「中道(ちゅうどう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [仏教語, エッセイ, 仏教, 中道, ブッダ, 初転法輪, マインドフルネス, 生き方]
 created: 2026-09-04
 published_url: ""

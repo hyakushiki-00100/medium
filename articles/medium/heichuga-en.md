@@ -3,7 +3,7 @@ title: "A Man Asked How to Free a Goose Without Breaking Its Bottle. The Teacher
 subtitle: "The Zen Koan \"Heichuga\" (瓶中鵝)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Reframing", "Self Improvement", "Mindfulness", "Problem Solving", "Zen"]
 created: 2026-09-13
 published_url: ""

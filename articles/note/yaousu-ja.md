@@ -2,7 +2,7 @@
 title: "頭上を飛んでいた鳥はもう飛び去ったと答えた弟子の鼻を、師はいきなりつかんでひねり上げました。禅の公案「野鴨子(やおうす)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 馬祖, 百丈, マインドフルネス]
 created: 2026-09-09
 published_url: ""

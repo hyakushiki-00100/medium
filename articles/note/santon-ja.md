@@ -2,7 +2,7 @@
 title: "旅の行き先も日付も、寸分たがわず正確に答えた男に、師は棒六十発の借りがあると告げました。禅の公案「洞山三頓(とうざんさんとん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 洞山守初, 雲門文偃, マインドフルネス]
 created: 2026-09-15
 published_url: ""

@@ -2,7 +2,7 @@
 title: "何ものとも連れ添わない者とは誰かと問うた男に、渡されたのは川を丸ごと飲み干せという課題でした。禅の公案「西江水(せいこうすい)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, マインドフルネス, 自己変革]
 created: 2026-09-07
 published_url: ""

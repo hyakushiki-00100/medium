@@ -3,7 +3,7 @@ title: "The Hardest Possible Self-Punishment Was Already Tried. The Buddhist Wor
 subtitle: "He starved for years, then accepted a bowl of rice — and the men who had starved beside him walked away. The Buddhist Word \"Chudo\" (中道)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [Discipline, "Self Improvement", Mindfulness, Sustainability, Buddhism]  # tag-strategist確定済み。primary Discipline・4枠目Sustainabilityはシリーズ初出。4枠目は当初Burnoutを検討したがmukanjo(洞山無寒暑)のprimaryと重複するため変更
 created: 2026-09-04
 published_url: ""

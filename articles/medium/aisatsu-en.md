@@ -3,7 +3,7 @@ title: "Every Greeting Used to Be a Real Test. The Zen Word \"Ichi Ai Issatsu\" 
 subtitle: "The word for a greeting once meant testing how deep someone's understanding was. The Zen Word \"Ichi Ai Issatsu\" (一挨一拶)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [Presence, "Self Improvement", Mindfulness, Communication, Zen]
 created: 2026-09-05
 published_url: ""

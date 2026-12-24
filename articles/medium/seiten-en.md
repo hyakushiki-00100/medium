@@ -3,7 +3,7 @@ title: "A Governor Insulted the Monk Who Wouldn't Look Up From His Reading. The 
 subtitle: "The Monk Called Out His Title and Asked Him a Question. The Zen Story \"Kumo wa Seiten ni Ari\" (雲在青天水在瓶)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Perception", "Self Improvement", "Mindfulness", "Presence", "Zen"]
 created: 2026-09-25
 published_url: ""

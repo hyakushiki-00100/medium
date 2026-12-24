@@ -3,7 +3,7 @@ title: "His Answer Was the Wealth He Said He Lacked. The Zen Case \"Seizei Kohin
 subtitle: "A monk called himself destitute and asked for help. His teacher said he'd already been paid in full. The Zen Case \"Seizei Kohin\" (清税孤貧)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Scarcity Mindset", "Self Improvement", Mindfulness, Confidence, Zen]
 created: 2026-09-05
 published_url: ""

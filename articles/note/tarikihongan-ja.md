@@ -2,7 +2,7 @@
 title: "自分の力を手放すのは、独りで抱え込むより難しい。仏教語「他力本願(たりきほんがん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [仏教語, エッセイ, 仏教, 他力本願, 法然, 親鸞, マインドフルネス, 生き方]
 created: 2026-09-03
 published_url: ""

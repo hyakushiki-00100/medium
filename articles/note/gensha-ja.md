@@ -2,7 +2,7 @@
 title: "ほかの師を訪ねる旅に出た僧は、山を越える前に足の指を打ちつけ、引き返しました。禅語「達磨不来東土(だるまとうどにきたらず)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 逸話, 玄沙師備, 雪峰義存, マインドフルネス]
 created: 2026-10-01
 published_url: ""

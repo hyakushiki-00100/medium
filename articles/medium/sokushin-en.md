@@ -3,7 +3,7 @@ title: "He Left a Secure Path in His Teens. A Teacher in China Gave Him Every Ra
 subtitle: "A Teacher in China Gave Him Every Rank, Then Died. The Buddhist Word \"Sokushin Jōbutsu\" (即身成仏)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Self Actualization", "Self Improvement", Mindfulness, Productivity, Buddhism]  # tag-strategist確定済み。primary Self Actualizationはシリーズ全体で初出
 created: 2026-10-01
 published_url: ""

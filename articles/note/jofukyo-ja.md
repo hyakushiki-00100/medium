@@ -2,7 +2,7 @@
 title: "出会う人すべてに頭を下げ、いずれ仏になると告げて回った僧がいました。石を投げられても叫び続けたといいます。仏教語「常不軽(じょうふきょう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [仏教語, エッセイ, 仏教, 常不軽, 法華経, 日蓮, マインドフルネス, 人間関係]
 created: 2026-09-17
 published_url: ""

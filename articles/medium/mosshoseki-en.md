@@ -3,7 +3,7 @@ title: "A Monk Said His Understanding Came From Beyond the Senses. The Ferryman 
 subtitle: "The Ferryman Knocked Him Into the River With an Oar. The Zen Story \"Mosshoseki\" (没蹤跡)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Letting Go", "Self Improvement", "Mindfulness", "Authenticity", "Zen"]
 created: 2026-09-19
 published_url: ""

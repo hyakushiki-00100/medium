@@ -3,7 +3,7 @@ title: "He Asked Who Keeps Company With Nothing at All. He Was Given a River to 
 subtitle: "The Zen Koan \"Seikousui\" (西江水)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Self-Reliance", "Self Improvement", Mindfulness, Mentorship, Zen]
 created: 2026-09-07
 published_url: ""

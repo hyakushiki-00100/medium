@@ -3,7 +3,7 @@ title: "Two Brothers Described the Same Miracle Differently. One Answer Was Grad
 subtitle: "The Zen Koan \"Daihi Senju Gen\" (大悲千手眼)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Intuition", "Self Improvement", "Mindfulness", "Expertise", "Zen"]
 created: 2026-09-10
 published_url: ""

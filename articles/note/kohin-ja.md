@@ -2,7 +2,7 @@
 title: "答えは、彼自身の返事の中にすでにありました。禅の公案「清税孤貧(せいぜいこひん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 清税孤貧, 曹山本寂, マインドフルネス, 自己肯定感]
 created: 2026-09-05
 published_url: ""
