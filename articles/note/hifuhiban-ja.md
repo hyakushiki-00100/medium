@@ -2,7 +2,7 @@
 title: "「幡が動いている」「いや、風が動いている」。言い争う二人の僧に、六祖慧能は言った。「動いているのは、あなたがたの心だ」。禅の公案「非風非幡(ひふうひばん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 非風非幡, 慧能, 六祖壇経, マインドフルネス, 思い込み]
 created: 2026-08-17
 published_url: ""

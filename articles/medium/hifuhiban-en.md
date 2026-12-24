@@ -3,7 +3,7 @@ title: "Two monks argued whether the flag was moving or the wind. The Sixth Patr
 subtitle: "The Zen Case \"Not the Wind, Not the Flag\" (非風非幡)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Self Awareness", "Self Improvement", Mindfulness, "Emotional Intelligence", Zen]  # 5枠目 Zen は編集画面で Japan/Philosophy と比較（tag-tracker 参照）
 created: 2026-08-17
 published_url: ""

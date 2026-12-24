@@ -3,7 +3,7 @@ title: "A Monk Left to Find Other Teachers and Stubbed His Toe on the Way. He Tu
 subtitle: "He Turned Back, and Later Gave a Two-Line Reason for Never Leaving. The Zen Phrase \"Daruma Todo ni Kitarazu\" (達磨不来東土)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Contentment", "Self Improvement", "Mindfulness", "Career", "Zen"]
 created: 2026-10-01
 published_url: ""

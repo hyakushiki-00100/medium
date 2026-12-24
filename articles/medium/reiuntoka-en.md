@@ -3,7 +3,7 @@ title: "Thirty Years of Searching Found Nothing. One Ordinary Flower, No Differe
 subtitle: "The Zen Verse \"Reiun Toka\" (霊雲桃花)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Perseverance", "Self Improvement", "Mindfulness", "Personal Growth", "Zen"]
 created: 2026-09-12
 published_url: ""

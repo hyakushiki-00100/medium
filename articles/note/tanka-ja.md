@@ -2,7 +2,7 @@
 title: "寒い日、僧は寺の木の仏像を燃やして暖を取りました。とがめられると「舎利を探しているのです」と答えました。禅の逸話「丹霞焼仏(たんかしょうぶつ)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 逸話, 丹霞天然, 丹霞焼仏, マインドフルネス]
 created: 2026-09-30
 published_url: ""

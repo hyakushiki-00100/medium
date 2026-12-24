@@ -2,7 +2,7 @@
 title: "李翺が「会ってみれば、噂ほどの人物ではない」と言うと、薬山は「なぜ耳は信じて、目は信じないのか」と切り返しました。禅の逸話「雲在青天水在瓶」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 逸話, 薬山惟儼, 李翺, マインドフルネス]
 created: 2026-09-25
 published_url: ""

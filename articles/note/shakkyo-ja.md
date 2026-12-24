@@ -2,7 +2,7 @@
 title: "鹿を追う猟師が、僧に鹿を見なかったかと尋ねました。僧は、一本の矢で何頭射るのかと聞き返しました。禅の逸話「石鞏張弓(せっきょうちょうきゅう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 逸話, 石鞏慧蔵, 馬祖道一, マインドフルネス]
 created: 2026-10-01
 published_url: ""

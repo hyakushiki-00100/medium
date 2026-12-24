@@ -2,7 +2,7 @@
 title: "瓶を割らずに鵞鳥を出す方法を尋ねた男に、師は名ではなく肩書きを呼びました。禅の公案「瓶中鵝(へいちゅうが)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 南泉普願, 陸亘, マインドフルネス]
 created: 2026-09-13
 published_url: ""

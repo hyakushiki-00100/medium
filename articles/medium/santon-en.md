@@ -3,7 +3,7 @@ title: "A Monk Described His Travels in Precise Detail. The Teacher Said He'd Ea
 subtitle: "The Zen Koan \"Tozan Santon\" (洞山三頓)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Autopilot", "Self Improvement", "Mindfulness", "Self Awareness", "Zen"]
 created: 2026-09-15
 published_url: ""

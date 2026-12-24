@@ -3,7 +3,7 @@ title: "A Monk Asked About Kanadeva's Teaching. The Teacher Answered: Snow, Pile
 subtitle: "The Teacher Answered: Snow, Piled Inside a Silver Bowl. The Zen Phrase \"Ginwanri ni Yuki o Moru\" (銀椀裏盛雪)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Excellence", "Self Improvement", "Mindfulness", "Productivity", "Zen"]
 created: 2026-09-17
 published_url: ""

@@ -2,7 +2,7 @@
 title: "「挨拶」は、もともと本気の勝負でした。禅語「一挨一拶(いちあいいっさつ)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 一挨一拶, 挨拶, マインドフルネス, コミュニケーション]
 created: 2026-09-05
 published_url: ""

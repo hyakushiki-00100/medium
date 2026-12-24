@@ -2,7 +2,7 @@
 title: "外のものを持ち出さずに答えてほしいと乞う僧に、師はまったく同じ木の名を、もう一度そのまま返しました。禅の公案「庭前柏樹子(ていぜんはくじゅし)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 趙州, マインドフルネス, シンプルさ]
 created: 2026-09-07
 published_url: ""

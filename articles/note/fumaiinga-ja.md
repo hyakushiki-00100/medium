@@ -2,7 +2,7 @@
 title: "「深く修めた者は因果に落ちないか」に「落ちない」と答えた老僧は、五百回キツネに生まれ変わりました。百丈懐海が返した、たった四文字。禅の公案「不昧因果」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 不昧因果, 百丈懐海, 無門関, マインドフルネス, 因果]
 created: 2026-08-23
 published_url: ""

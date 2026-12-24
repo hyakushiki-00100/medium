@@ -3,7 +3,7 @@ title: "A Hunter Chasing Deer Asked a Monk If He'd Seen Them Go By. The Monk Ask
 subtitle: "The Monk Asked How Many He Could Shoot With One Arrow. The Zen Story \"Sekkyo Chokyu\" (石鞏張弓)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Self Reflection", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-10-01
 published_url: ""

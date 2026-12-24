@@ -3,7 +3,7 @@ title: "A Monk Asked Him Not to Answer Using Anything External. The Teacher Name
 subtitle: "The Zen Koan \"Teizen Hakujushi\" (庭前柏樹子)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Groundedness", "Self Improvement", "Mindfulness", "Simplicity", "Zen"]
 created: 2026-09-07
 published_url: ""

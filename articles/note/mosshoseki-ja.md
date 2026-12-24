@@ -2,7 +2,7 @@
 title: "どこで学んだのかと問われた僧が「耳や目の届かないところです」と答えると、師は櫂で打って、僧を川に落としました。禅の逸話「没蹤跡(もっしょうせき)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 逸話, 船子德誠, 夾山善會, マインドフルネス]
 created: 2026-09-19
 published_url: ""

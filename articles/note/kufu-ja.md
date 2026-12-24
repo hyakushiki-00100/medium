@@ -2,7 +2,7 @@
 title: "「工夫」と「カンフー」は、同じ根から生まれました。禅語「工夫(くふう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 工夫, 座禅, マインドフルネス, 継続力]
 created: 2026-09-05
 published_url: ""

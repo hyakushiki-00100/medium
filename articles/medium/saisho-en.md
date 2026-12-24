@@ -3,7 +3,7 @@ title: "His Teacher Asked Why He Was Planting So Many Pines Deep in the Mountain
 subtitle: "The Monk Gave Two Reasons, Then Struck the Ground With His Hoe. The Zen Story \"Rinzai Saisho\" (臨済栽松)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Legacy", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-10-01
 published_url: ""

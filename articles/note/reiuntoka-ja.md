@@ -2,7 +2,7 @@
 title: "三十年探しても、何も見つかりませんでした。数えきれない花と変わらない一輪が、ついにそれを見つけました。禅の逸話「霊雲桃花(れいうんとうか)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 逸話, 霊雲志勤, 潙山霊祐, マインドフルネス]
 created: 2026-09-12
 published_url: ""

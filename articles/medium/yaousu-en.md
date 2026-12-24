@@ -3,7 +3,7 @@ title: "A Student Said the Birds Had Already Flown Away. His Teacher Grabbed His
 subtitle: "The Zen Koan \"Yaousu\" (野鴨子)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Attention", "Self Improvement", "Mindfulness", "Productivity", "Zen"]
 created: 2026-09-09
 published_url: ""

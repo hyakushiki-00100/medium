@@ -2,7 +2,7 @@
 title: "同じ奇跡を兄弟が別々の言葉で言い表すと、片方の答えには八割しか合っていないという判定が下りました。禅の公案「大悲千手眼(だいひせんじゅげん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 雲巌, 道吾, マインドフルネス]
 created: 2026-09-10
 published_url: ""

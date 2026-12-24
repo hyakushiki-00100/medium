@@ -2,7 +2,7 @@
 title: "山奥で松を植える弟子に、師はなぜそんなに植えるかと聞きました。弟子は理由を二つ答え、鍬で地を打ちました。禅の逸話「臨済栽松(りんざいさいしょう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 逸話, 臨済義玄, 黄檗希運, マインドフルネス]
 created: 2026-10-01
 published_url: ""
