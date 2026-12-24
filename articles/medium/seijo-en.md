@@ -51,7 +51,7 @@ In The Principles of Psychology, in 1890, William James wrote that a man has "as
 
 Many successful people have quietly settled Fayan's question: the one at the office is a performance, and the real one shows up on Saturday. It's a comforting answer, and an expensive one, because it writes off most of the waking week as time spent being someone else.
 
-James offers a better test. Being brisk at work and soft at home is division of labor, and nothing needs fixing. The thing to look for is the fear: the colleague you'd hate your kids to overhear you talking to, the hobby you'd never mention to your boss, the opinion you hold in only one building. Pick one of those and carry it across, once, in a small way. Mention the choir. Speak to the junior analyst as you would with your daughter listening.
+James offers a better test. Being brisk at work and soft at home is division of labor, and nothing needs fixing. The thing to look for is the fear: the colleague you'd hate your kids to overhear you talking to, the hobby you'd never mention to your boss, the opinion you hold in only one building. Pick one of those and change it until you wouldn't mind being caught at it. Mention the choir. Speak to the junior analyst as you would with your daughter listening.
 
 ## Five years in the next room
 
