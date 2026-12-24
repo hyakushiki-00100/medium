@@ -3,7 +3,7 @@ title: "Ten Flawless Gems Aren't the Treasure. Lighting Your Own Corner Is. Saic
 subtitle: "Saichō’s \"Ichigū o Terasu\" (一隅を照らす)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [Impact, "Self Improvement", Mindfulness, Career, Buddhism]  # 5枠目は Zen ではなく Buddhism（本記事は天台宗であり禅宗ではないため）。編集画面で Japan/Philosophy とも比較（tag-tracker 参照）
 created: 2026-08-06
 published_url: ""

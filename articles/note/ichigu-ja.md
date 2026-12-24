@@ -2,7 +2,7 @@
 title: "十枚の宝石は国宝じゃない。自分の持ち場を照らすことだ。最澄「一隅を照らす」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [仏教語, エッセイ, 仏教, 一隅を照らす, 最澄, 天台宗, マインドフルネス, 生き方]
 created: 2026-08-06
 published_url: ""

@@ -3,7 +3,7 @@ title: "A Monk Bowed to Everyone He Met and Called Them Future Buddhas. They Thr
 subtitle: "The Buddhist Word \"Jofukyo\" (常不軽)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [Respect, "Self Improvement", Mindfulness, Relationships, Buddhism]  # tag-strategist確定済み。primary Respectはシリーズ全体で初出
 created: 2026-09-17
 published_url: ""
