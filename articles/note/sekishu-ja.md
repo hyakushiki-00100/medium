@@ -2,7 +2,7 @@
 title: "気の利いた答えは、そもそも問われていない。白隠の公案「隻手の声」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 隻手の声, 白隠慧鶴, 公案, マインドフルネス, 意思決定]
 created: 2026-07-27
 published_url: ""

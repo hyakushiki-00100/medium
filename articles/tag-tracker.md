@@ -42,11 +42,11 @@ Medium 記事ごとに確定した **5 タグ**を記録するシリーズ横断
 | 隻手の声 sekishu | **Critical Thinking** | Self Improvement | Mindfulness | Leadership | Zen | 公開済み（Medium）。白隠慧鶴の公案＝論理で解けない問いを「解こうとせず留まる」。看脚下（まだ解ける一歩がある）とは対照的な切り口。primary Critical Thinking はシリーズ初。※kufu(工夫)と「器用な答えを求める姿勢」というテーマで近接するが、kufuは語源の意味の分岐を扱う角度で差別化済み(2026-09-05) |
 | 無功徳 mukudoku | **Generosity** | Self Improvement | Mindfulness | Leadership | Zen | 公開済み。梁武帝と達磨「無功徳」問答＝見返り目当ての善行は取引に姿を変える。primary Generosity はシリーズ初。※ginwan(銀椀裏盛雪)と「目立たない働き」というテーマで近接するが、本記事は見返りを求める心そのものへの問い、ginwanは精緻さの仕上がりそのものが継ぎ目なく見分けがつかなくなるという角度で差別化(2026-09-17) |
 | 主人公 shujinko | **Self Awareness** | Self Improvement | Mindfulness | Mental Health | Zen | 公開済み。瑞巌師彦の日課「主人公!／はい」＝自分の内側の主導権の点検。primary Self Awareness はシリーズ初（genkan の Habits と被らないよう選定）。※heichuga(瓶中鵝、自分で自分を呼ぶ日課ではなく他者からの呼びかけ)と「名を呼ぶ/呼ばれる」というテーマで近接するが、本記事は自分で自分に問いかける習慣、heichugaは他者からの呼びかけに肩書きを介さず応じてしまう瞬間という角度で差別化(2026-09-14) |
-| 看脚下 kankyakka | **Decision Making** | Productivity | Self Improvement | Mindfulness | Zen | 新規（draft）。不確実性下では遠い地平線でなく足元の一歩＝分析麻痺への処方。primary Decision Making はシリーズ初 |
-| 一期一会 ichigoichie | **Life Lessons** | Self Improvement | Mindfulness | Relationships | Zen | 新規（draft）。反復前提が「今ここ」を蝕む＝会議/対話の全注意。primary Life Lessons はシリーズ初。公開時に Relationships/Mindfulness へ回す選択も可。※aisatsu(一挨一拶)と「目の前の相手・場への全注意」というテーマで近接するが、根拠が「二度と来ない(無常)」か「もともと相手を読み取る行為だった(語源)」かで角度が異なる(2026-09-05) |
-| 玄関 genkan | **Habits** | Self Improvement | Mindfulness | Japan | Zen | 新規（draft）。日常語「玄関」の禅由来＝敷居は状態を切り替える装置。primary Habits はシリーズ初。公開時に Productivity/Mindfulness へ回す選択も可 |
-| 放下著 hogejaku | **Minimalism** | Self Improvement | Mindfulness | Productivity | Zen | 新規（draft）。手放す／過負荷の荷（＝空っぽへの執着も下ろす）。primary Minimalism はシリーズ初で重複なし |
-| 喝 katsu | **Leadership** | Communication | Self Improvement | Mindfulness | Zen | 新規（draft）。喝＝声量でなく的確な中断。法雨と Leadership が被るため、公開時に先頭を Communication へ回す選択も可 |
+| 看脚下 kankyakka | **Decision Making** | Productivity | Self Improvement | Mindfulness | Zen | 公開済み。不確実性下では遠い地平線でなく足元の一歩＝分析麻痺への処方。primary Decision Making はシリーズ初 |
+| 一期一会 ichigoichie | **Life Lessons** | Self Improvement | Mindfulness | Relationships | Zen | 公開済み。反復前提が「今ここ」を蝕む＝会議/対話の全注意。primary Life Lessons はシリーズ初。公開時に Relationships/Mindfulness へ回す選択も可。※aisatsu(一挨一拶)と「目の前の相手・場への全注意」というテーマで近接するが、根拠が「二度と来ない(無常)」か「もともと相手を読み取る行為だった(語源)」かで角度が異なる(2026-09-05) |
+| 玄関 genkan | **Habits** | Self Improvement | Mindfulness | Japan | Zen | 公開済み。日常語「玄関」の禅由来＝敷居は状態を切り替える装置。primary Habits はシリーズ初。公開時に Productivity/Mindfulness へ回す選択も可 |
+| 放下著 hogejaku | **Minimalism** | Self Improvement | Mindfulness | Productivity | Zen | 公開済み。手放す／過負荷の荷（＝空っぽへの執着も下ろす）。primary Minimalism はシリーズ初で重複なし |
+| 喝 katsu | **Leadership** | Communication | Self Improvement | Mindfulness | Zen | 公開済み。喝＝声量でなく的確な中断。法雨と Leadership が被るため、公開時に先頭を Communication へ回す選択も可 |
 | 拈華微笑 nengemisho | **Communication** | Self Improvement | Mindfulness | Relationships | Zen | 言葉なしの理解。A-un と近いため先頭を Communication にして差別化。※aisatsu(一挨一拶)と「言葉を超えた真の理解」というテーマで近接するが、aisatsuは日常の挨拶という軽い儀礼の中にこそ本気の一瞬があったという角度で差別化済み(2026-09-05) |
 | 一華開五葉 ikkegoyo | **Productivity** | Self Improvement | Mindfulness | Personal Growth | Zen | 成果は順序の結果。四半期成果への静かな反論 |
 | 鏡花水月 kyokasuigetsu | **Social Media** | Self Improvement | Mindfulness | Mental Health | Zen | いいね/承認への非執着。SNS 時代に刺さる |

@@ -2,7 +2,7 @@
 title: "いいことをした。見返りを待つのはやめよう。禅の答え「無功徳(むくどく)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 無功徳, 達磨, 人間関係, マインドフルネス, 自己管理]
 created: 2026-07-27
 published_url: ""

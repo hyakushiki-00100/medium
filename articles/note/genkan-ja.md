@@ -2,7 +2,7 @@
 title: "「玄関」は、靴を脱ぐ場所じゃなかった。禅語「玄関(げんかん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 玄関, 禅, 習慣, マインドフルネス, 暮らし]
 created: 2026-07-26
 published_url: ""

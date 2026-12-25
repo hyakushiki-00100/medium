@@ -2,7 +2,7 @@
 title: "特別な状態を追うのをやめよう。禅の答え「平常心是道(びょうじょうしんこれどう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 平常心是道, 南泉普願, 馬祖道一, マインドフルネス, メンタルヘルス]
 created: 2026-08-06
 published_url: ""

@@ -2,7 +2,7 @@
 title: "「またの機会に」は、二度と来ない。禅語「一期一会(いちごいちえ)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 一期一会, 茶道, 人間関係, マインドフルネス, 生き方]
 created: 2026-07-26
 published_url: ""

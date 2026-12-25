@@ -2,7 +2,7 @@
 title: "提灯が消えたら、足元を見る。禅語「看脚下(かんきゃっか)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 看脚下, 五祖法演, 意思決定, マインドフルネス, 生産性]
 created: 2026-07-26
 published_url: ""

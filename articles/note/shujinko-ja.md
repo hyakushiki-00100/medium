@@ -2,7 +2,7 @@
 title: "「主人公」、いるか。禅語「主人公(しゅじんこう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 主人公, 瑞巌師彦, 習慣, マインドフルネス, 自己管理]
 created: 2026-07-26
 published_url: ""

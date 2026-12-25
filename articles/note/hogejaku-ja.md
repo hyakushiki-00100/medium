@@ -2,7 +2,7 @@
 title: "「もう手放した」が、いちばん重い。禅語「放下著(ほうげじゃく)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 放下著, 手放す, ミニマリズム, マインドフルネス, 生産性]
 created: 2026-07-26
 published_url: ""

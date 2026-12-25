@@ -2,7 +2,7 @@
 title: "「喝を入れる」は、怒鳴ることじゃない。禅語「喝(かつ)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 仏教, 喝, 臨済, マネジメント, マインドフルネス, 集中力]
 created: 2026-07-25
 published_url: ""
