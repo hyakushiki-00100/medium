@@ -3,7 +3,7 @@ title: "A Monk Told His Teacher He Was Ready to Hatch and Asked for Help. The Te
 subtitle: "The Teacher Asked Whether He'd Come Out Alive. The Zen Koan \"Kyosei Sottaku\" (鏡清啐啄)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Coaching", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-11-18
 published_url: ""

@@ -2,7 +2,7 @@
 title: "殻の内側からつついているので、外からつついてほしい。僧がそう頼むと、師は生きて出られるのかと尋ねました。禅の公案「鏡清啐啄(きょうせいそったく)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 啐啄同時, 碧巌録, マインドフルネス]
 created: 2026-11-18
 published_url: ""

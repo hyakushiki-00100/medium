@@ -3,7 +3,7 @@ title: "A Monk Asked Whether a Mind With No Thoughts Could Still Be at Fault. Th
 subtitle: "The Answer Was a Single Name, and Commentators Have Argued About It for Centuries. The Zen Koan \"Unmon Shumi\" (雲門須弥)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Responsibility", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-12-02
 published_url: ""

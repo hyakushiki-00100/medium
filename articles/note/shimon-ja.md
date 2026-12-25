@@ -2,7 +2,7 @@
 title: "町の名で呼ばれていた師に、僧は「趙州とは何か」と尋ねました。師は、道案内のような答えを返しました。禅の公案「趙州四門(じょうしゅうしもん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 趙州, 碧巌録, マインドフルネス]
 created: 2026-12-02
 published_url: ""

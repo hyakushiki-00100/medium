@@ -3,7 +3,7 @@ title: "A Zen Teacher Called His Monks Dreg-Guzzlers and Went at Them With a Sti
 subtitle: "Then He Told Them There Were No Zen Teachers in All of China. The Zen Koan \"Obaku Toshu Sokan\" (黄檗噇酒糟漢)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Professional Development", "Self Improvement", "Mindfulness", "Learning", "Zen"]
 created: 2026-12-09
 published_url: ""

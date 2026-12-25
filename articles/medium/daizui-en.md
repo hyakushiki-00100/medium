@@ -3,7 +3,7 @@ title: "A Monk Asked Whether Anything Survives the End of the World. He Didn't L
 subtitle: "He Didn't Like His Teacher's Answer and Went Hundreds of Miles to Ask Someone Else. The Zen Koan \"Daizui Goka\" (大隋劫火)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Honesty", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-11-28
 published_url: ""

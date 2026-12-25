@@ -3,7 +3,7 @@ title: "After the Summer Retreat, a Teacher Asked His Monks to Check His Eyebrow
 subtitle: "Three Teachers Answered, One of Them in a Single Word. The Zen Koan \"Suigan Bimo\" (翠巌眉毛)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Humility", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-10-24
 published_url: ""

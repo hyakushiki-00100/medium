@@ -3,7 +3,7 @@ title: "A Monk Asked His Teacher What the Most Extraordinary Thing in the World 
 subtitle: "The Monk Bowed at the Answer, and the Teacher Hit Him. The Zen Koan \"Dokuza Daiyuho\" (独坐大雄峰)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Solitude", "Self Improvement", "Mindfulness", "Productivity", "Zen"]
 created: 2026-12-05
 published_url: ""

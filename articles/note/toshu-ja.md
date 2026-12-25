@@ -2,7 +2,7 @@
 title: "僧を「酒かすをむさぼる連中」と呼んで棒を振るった師は、この国に禅の師はいない、と言いました。禅の公案「黄檗噇酒糟漢(おうばくとうしゅそうかん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 黄檗, 碧巌録, マインドフルネス]
 created: 2026-12-09
 published_url: ""

@@ -3,7 +3,7 @@ title: "A Teacher Returned From the Hills, and a Monk Asked How Far He'd Got. Hi
 subtitle: "His Answer Named No Place at All. The Zen Koan \"Chosa Yuzan\" (長沙遊山)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Rest", "Self Improvement", "Mindfulness", "Productivity", "Zen"]
 created: 2026-10-07
 published_url: ""

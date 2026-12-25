@@ -3,7 +3,7 @@ title: "Ten Monks Walked a Layman to the Gate, and He Pointed at the Snow. One o
 subtitle: "One of Them Asked Where the Flakes Were Falling. The Zen Koan \"Layman Pang's Snowflakes\" (好雪片片)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Overthinking", "Self Improvement", "Mindfulness", "Psychology", "Zen"]
 created: 2026-12-17
 published_url: ""

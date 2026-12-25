@@ -2,7 +2,7 @@
 title: "「世界が燃え尽きるとき、これも壊れるのか」。僧は師の答えに納得できず、遠くの別の師のもとへ聞きに行きました。禅の公案「大隋劫火(だいずいごうか)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 大隋, 碧巌録, マインドフルネス]
 created: 2026-11-28
 published_url: ""

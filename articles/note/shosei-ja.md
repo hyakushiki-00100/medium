@@ -2,7 +2,7 @@
 title: "雲門が堂で説法をしていると、鐘が鳴りました。雲門は僧たちに、なぜその音で袈裟を着けるのかと尋ねました。禅の公案「鐘声七条(しょうせいしちじょう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 雲門, 無門関, マインドフルネス]
 created: 2026-11-18
 published_url: ""

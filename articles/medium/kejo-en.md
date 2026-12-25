@@ -3,7 +3,7 @@ title: "A Guide Conjured a City for His Exhausted Travelers. Once They Had Reste
 subtitle: "Once They Had Rested, He Made It Disappear. The Buddhist Word \"Kejō\" (化城)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Motivation", "Self Improvement", "Mindfulness", "Leadership", "Buddhism"]
 created: 2026-12-23
 published_url: ""

@@ -2,7 +2,7 @@
 title: "師が簾を指さすと、二人の僧が行って巻き上げました。二人は同じことをしたのに、師の判定はたった四文字でした。禅の公案「二僧巻簾(にそうけんれん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 法眼文益, 無門関, マインドフルネス]
 created: 2026-10-07
 published_url: ""

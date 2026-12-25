@@ -3,7 +3,7 @@ title: "A Monk Asked What a Lotus Is Before It Rises Out of the Water. The Teach
 subtitle: "The Teacher Answered in One Word, and Then in One Word Again. The Zen Koan \"Chimon Renge Kayo\" (智門蓮花荷葉)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Potential", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-12-10
 published_url: ""

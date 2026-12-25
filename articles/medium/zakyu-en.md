@@ -3,7 +3,7 @@ title: "A Monk Asked His Teacher the Question Every Zen Student Asks. The Answer
 subtitle: "The Answer Took Four Characters and Contained No Philosophy at All. The Zen Koan \"Kyorin Zakyu Joro\" (香林坐久成労)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Fatigue", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-11-28
 published_url: ""

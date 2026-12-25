@@ -3,7 +3,7 @@ title: "A Visitor Asked the Buddha a Question, and the Buddha Said Nothing. The 
 subtitle: "The Visitor Bowed and Left; the Buddha's Own Attendant Had to Ask What He'd Understood. The Zen Koan \"Gedo Monbutsu\" (外道問仏)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Curiosity", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-10-30
 published_url: ""

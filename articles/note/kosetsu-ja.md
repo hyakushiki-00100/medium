@@ -2,7 +2,7 @@
 title: "十人の僧に門まで見送られた在家の男が、降る雪を指さしました。一人の僧が、雪はどこに落ちるのかと尋ねました。禅の公案「好雪片片(こうせつへんぺん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 龐居士, 碧巌録, マインドフルネス]
 created: 2026-12-17
 published_url: ""

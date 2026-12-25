@@ -2,7 +2,7 @@
 title: "この世でいちばんすばらしいことは何かと僧は尋ねました。答えを聞いて僧が礼拝すると、師は僧を打ちました。禅の公案「独坐大雄峰(どくざだいゆうほう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 百丈, 碧巌録, マインドフルネス]
 created: 2026-12-05
 published_url: ""

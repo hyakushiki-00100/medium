@@ -2,7 +2,7 @@
 title: "仏が黙っていると、ほかの教えの修行者は礼拝して帰りました。阿難は仏に、あの人は何がわかったのかと尋ねました。禅の公案「外道問仏(げどうもんぶつ)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 阿難, 無門関, マインドフルネス]
 created: 2026-10-30
 published_url: ""

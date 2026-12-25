@@ -2,7 +2,7 @@
 title: "山歩きから戻った師に、僧はどこまで行ったのかと尋ねました。師の答えには、地名が一つも出てきませんでした。禅の公案「長沙遊山(ちょうさゆうざん)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 長沙景岑, 碧巌録, マインドフルネス]
 created: 2026-10-07
 published_url: ""

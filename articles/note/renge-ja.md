@@ -2,7 +2,7 @@
 title: "水から出る前の蓮は何か、と僧は尋ねました。師はひとことで答え、出たあとの蓮にもひとことで答えました。禅の公案「智門蓮花荷葉(ちもんれんげかよう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 智門, 碧巌録, マインドフルネス]
 created: 2026-12-10
 published_url: ""

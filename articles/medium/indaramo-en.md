@@ -3,7 +3,7 @@ title: "A Giant Buddha's Pedestal Is Carved With Tiny Worlds Almost Nobody Sees.
 subtitle: "Buddhist Monks Pictured Jewels Mirroring Each Other Forever. The Buddhist Word \"Indara Mō\" (因陀羅網)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [Interdependence, "Self Improvement", Mindfulness, Japan, Buddhism]  # primary Interdependence はシリーズ全体で初出。5枠目は Zen ではなく Buddhism（華厳宗のため、禅宗ではない）
 created: 2026-12-10
 published_url: ""

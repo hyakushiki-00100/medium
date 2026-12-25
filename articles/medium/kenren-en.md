@@ -3,7 +3,7 @@ title: "A Teacher Pointed at the Blinds, and Two Monks Went and Rolled Them Up. 
 subtitle: "Both Did Exactly the Same Thing; the Teacher's Verdict Was Four Words Long. The Zen Koan \"Niso Kenren\" (二僧巻簾)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Self Worth", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-10-07
 published_url: ""

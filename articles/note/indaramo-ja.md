@@ -2,7 +2,7 @@
 title: "大仏の台座には、仏の世界を細かく刻んだ蓮の花びらが並んでいます。けれども高い所にあって、下からはほとんど見えません。仏教語「因陀羅網(いんだらもう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [仏教語, エッセイ, 仏教, 因陀羅網, 華厳宗, 東大寺, マインドフルネス, 相互依存]
 created: 2026-12-10
 published_url: ""

@@ -3,7 +3,7 @@ title: "As He Addressed His Monks, a Zen Teacher Heard the Monastery Bell. He As
 subtitle: "He Asked His Monks Why They Answer It. The Zen Koan \"Shosei Shichijo\" (鐘声七条)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Freedom", "Self Improvement", "Mindfulness", "Productivity", "Zen"]
 created: 2026-11-18
 published_url: ""

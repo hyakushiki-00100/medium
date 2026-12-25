@@ -2,7 +2,7 @@
 title: "一念も起こさなければ、過ちはないのか。僧の問いに師は三文字で答え、その答えの解釈はいまも分かれています。禅の公案「雲門須弥(うんもんしゅみ)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 雲門, 従容録, マインドフルネス]
 created: 2026-12-02
 published_url: ""

@@ -3,7 +3,7 @@ title: "A Monk Asked a Teacher Named After His Town, "What Is Zhaozhou?" He Answ
 subtitle: "He Answered Like a Man Giving Directions. The Zen Koan \"Joshu Shimon\" (趙州四門)."
 platform: medium
 lang: en
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: ["Management", "Self Improvement", "Mindfulness", "Leadership", "Zen"]
 created: 2026-12-02
 published_url: ""

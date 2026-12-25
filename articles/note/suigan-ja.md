@@ -2,7 +2,7 @@
 title: "夏の修行の終わりに、師は僧たちに、眉毛がまだあるか見てくれと言いました。三人が答え、一人は一字だけでした。禅の公案「翠巌眉毛(すいがんびもう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 翠巌令参, 碧巌録, マインドフルネス]
 created: 2026-10-24
 published_url: ""

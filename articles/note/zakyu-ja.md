@@ -2,7 +2,7 @@
 title: "禅を学ぶ者が必ず尋ねる問いに、師は四文字で答えました。哲学のかけらもない答えでした。禅の公案「香林坐久成労(きょうりんざきゅうじょうろう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [禅語, エッセイ, 禅, 公案, 香林澄遠, 碧巌録, マインドフルネス]
 created: 2026-11-28
 published_url: ""

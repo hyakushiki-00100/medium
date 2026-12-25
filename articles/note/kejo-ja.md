@@ -2,7 +2,7 @@
 title: "疲れて引き返そうとする旅人たちのために、案内人は不思議な力で町を作り、みなが休み終えると消してしまいました。仏教語「化城(けじょう)」の話"
 platform: note
 lang: ja
-status: draft        # draft | review | revising | published
+status: published        # draft | review | revising | published
 tags: [仏教語, エッセイ, 仏教, 化城, 法華経, 目標, モチベーション, マインドフルネス]
 created: 2026-12-23
 published_url: ""
